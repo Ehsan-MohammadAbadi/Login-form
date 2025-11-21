@@ -1,0 +1,139 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Medium.ttf") format("truetype");
+}
+/* root */
+:root {
+  --blue: #1a237e;
+  --roboto: Roboto;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 10px;
+}
+
+*,
+*:after,
+*:before {
+  box-sizing: inherit;
+}
+
+/* class */
+
+body {
+  background-color: var(--blue);
+  font-size: 1.6rem;
+  font-family: var(--roboto);
+}
+
+.main {
+  display: flex;
+  position: relative;
+}
+
+.container {
+  position: fixed;
+  display: flex;
+  width: 80%;
+  height: 85vh;
+  background-color: whitesmoke;
+  margin: 8vh 10vw;
+  border-radius: 2rem;
+  justify-content: space-between;
+  z-index: 0;
+}
+
+.login {
+  width: 100%;
+  min-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 4rem;
+  gap: 5rem;
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.login__form-item {
+  width: 100%;
+  height: 6vh;
+  border: 0.2rem solid rgb(206, 206, 206);
+  border-radius: 0.8rem;
+}
+
+.btn-submit {
+  width: 100%;
+  height: 6vh;
+  background-color: #1a237e;
+  border-radius: 0.8rem;
+  color: white;
+  border: #1a237e;
+  cursor: pointer;
+}
+
+.signup {
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 4rem;
+  gap: 2rem;
+}
+
+.signup__form {
+  display: flex;
+  flex-direction: column;
+  margin-top: -10px;
+  gap: 3rem;
+}
+
+.signup__form-item {
+  width: 100%;
+  height: 6vh;
+  border: 0.2rem solid rgb(206, 206, 206);
+  border-radius: 0.8rem;
+}
+
+.other {
+  display: flex;
+  justify-content: space-around;
+}
+
+img {
+  width: 3rem;
+}
+
+.slide {
+  position: fixed;
+  width: 40%;
+  height: 85vh;
+  margin-top: 8vh;
+  left: 52vw;
+  border-radius: 2rem;
+  background-color: rgb(72, 0, 255);
+  color: white;
+  font-weight: lighter;
+  z-index: 1;
+  text-align: center;
+  align-content: center;
+  transition: all 500ms ease-in-out;
+}
+
+.slide--signup {
+  left: 10vw;
+}
+
+.slide-btn {
+  width: 20%;
+  height: 5vh;
+  background-color: transparent;
+  border: white 1px solid;
+  border-radius: 10px;
+  color: white;
+  font-family: var(--roboto);
+}
